@@ -4,20 +4,20 @@
 
 ## 받기
 
-- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/releases/latest/download/StormVoyage.apk) (27MB)
-- **윈도우 PC:** [StormVoyage.exe 받기](https://github.com/dustjdxon-beep/storm-voyage/releases/latest/download/StormVoyage.exe) (106MB)
+- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (27MB)
+- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (38MB, 압축 파일)
 
 ## 폰에 설치하기
 
-1. 위의 폰 링크를 눌러서 받아요.
+1. 위의 폰 링크를 눌러서 받아요. "파일이 기기를 손상시킬 수 있다"고 물으면 **다운로드**를 눌러요.
 2. 다 받아지면 알림을 누르거나, **내 파일 → 다운로드**에서 **StormVoyage**를 눌러요.
 3. "이 출처의 앱 설치 허용"을 물으면 켜고, 뒤로 가서 **설치**를 눌러요.
 4. 플레이스토어 앱이 아니라서 보호 경고가 뜰 수 있어요. **세부정보** → **무시하고 설치**를 눌러요.
 
 ## PC에서 하기
 
-1. 위의 PC 링크를 눌러서 받아요. 브라우저가 "흔하지 않은 파일"이라고 하면 **유지**를 눌러요.
-2. 받은 **StormVoyage**를 더블클릭해요.
+1. 위의 PC 링크를 눌러서 받아요.
+2. 받은 **StormVoyage-PC** 압축 파일을 더블클릭하고, 안에 있는 **StormVoyage**를 더블클릭해요. 압축 풀기를 물으면 **모두 압축 풀기** 후 다시 더블클릭해요.
 3. 파란 "Windows의 PC 보호" 창이 뜨면 **추가 정보** → **실행**을 눌러요.
 
 조작: WASD·방향키로 조종, 스페이스 충격파, Shift 부스터, 1·2·3 강화 카드, F11 전체 화면.
