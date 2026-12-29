@@ -1,1 +1,35 @@
-# storm-voyage
+# 폭풍 항해
+
+폭풍 치는 밤바다에서 배를 몰고 2분을 버티는 게임이에요. 지금은 시험판(0.2.0)이에요.
+
+## 받기
+
+- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/releases/latest/download/StormVoyage.apk) (27MB)
+- **윈도우 PC:** [StormVoyage.exe 받기](https://github.com/dustjdxon-beep/storm-voyage/releases/latest/download/StormVoyage.exe) (106MB)
+
+## 폰에 설치하기
+
+1. 위의 폰 링크를 눌러서 받아요.
+2. 다 받아지면 알림을 누르거나, **내 파일 → 다운로드**에서 **StormVoyage**를 눌러요.
+3. "이 출처의 앱 설치 허용"을 물으면 켜고, 뒤로 가서 **설치**를 눌러요.
+4. 플레이스토어 앱이 아니라서 보호 경고가 뜰 수 있어요. **세부정보** → **무시하고 설치**를 눌러요.
+
+## PC에서 하기
+
+1. 위의 PC 링크를 눌러서 받아요. 브라우저가 "흔하지 않은 파일"이라고 하면 **유지**를 눌러요.
+2. 받은 **StormVoyage**를 더블클릭해요.
+3. 파란 "Windows의 PC 보호" 창이 뜨면 **추가 정보** → **실행**을 눌러요.
+
+조작: WASD·방향키로 조종, 스페이스 충격파, Shift 부스터, 1·2·3 강화 카드, F11 전체 화면.
+
+## 알아두기
+
+- 금화·배·기록은 각자 기기에 따로 저장돼요.
+- 새 버전이 나오면 같은 링크로 받아서 다시 설치하면 돼요. 기록은 그대로 남아요.
+- 시험판이라 안 켜지거나 이상하면 화면을 찍어서 알려 주세요.
+
+## 사용한 것
+
+- 게임 엔진: [Godot Engine](https://godotengine.org) — MIT 라이선스, Copyright (c) 2014-present Godot Engine contributors. 엔진에 들어 있는 다른 부품의 라이선스: [COPYRIGHT.txt](https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt)
+- 3D 배 모델: [Kenney](https://kenney.nl) Watercraft Kit — CC0
+- 글꼴: Black Han Sans, Noto Sans KR — SIL Open Font License 1.1
