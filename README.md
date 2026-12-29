@@ -1,11 +1,11 @@
 # 폭풍 항해
 
-폭풍 치는 밤바다에서 배를 몰고 2분을 버티는 게임이에요. 지금은 시험판(0.2.0)이에요.
+폭풍 치는 저녁 바다에서 배를 몰고 2분을 버티는 게임이에요. 지금은 시험판(0.3.0)이에요.
 
 ## 받기
 
-- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (27MB)
-- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (38MB, 압축 파일)
+- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (35MB)
+- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (46MB, 압축 파일)
 
 ## 폰에 설치하기
 
@@ -20,7 +20,9 @@
 2. 받은 **StormVoyage-PC** 압축 파일을 더블클릭하고, 안에 있는 **StormVoyage**를 더블클릭해요. 압축 풀기를 물으면 **모두 압축 풀기** 후 다시 더블클릭해요.
 3. 파란 "Windows의 PC 보호" 창이 뜨면 **추가 정보** → **실행**을 눌러요.
 
-조작: WASD·방향키로 조종, 스페이스 충격파, Shift 부스터, 1·2·3 강화 카드, F11 전체 화면.
+조작: WASD·방향키로 조종, 스페이스 충격파, Shift 부스터, 1·2·3 강화 카드, Esc 일시 정지, M 소리 켜고 끄기, F11 전체 화면.
+
+폰에서는 오른쪽 위 ‖ 버튼으로 멈추고, 거기서 소리·진동을 끌 수 있어요.
 
 ## 알아두기
 
@@ -31,5 +33,12 @@
 ## 사용한 것
 
 - 게임 엔진: [Godot Engine](https://godotengine.org) — MIT 라이선스, Copyright (c) 2014-present Godot Engine contributors. 엔진에 들어 있는 다른 부품의 라이선스: [COPYRIGHT.txt](https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt)
-- 3D 배 모델: [Kenney](https://kenney.nl) Watercraft Kit — CC0
+- 3D 배 모델 (CC BY 4.0, 게임에 맞게 합치고 크기·면 수를 줄여 고쳐 씀):
+  - "Light SAR Speedboat" — GloriousBritain — https://sketchfab.com/3d-models/169bda1b05f54c14bc001548c7224e9a
+  - "Mass Boat" — farazghani — https://sketchfab.com/3d-models/c6f6d2bc33d94a0f82c3edc8c0aa2a39
+  - "Tug" — karnivool1988 — https://sketchfab.com/3d-models/2916aec5032b4196b89ea9a2d1e9277a
+  - "Viking Longship" — Foxx Assets — https://sketchfab.com/3d-models/ecc03f0875e34a0cb2e66c40b22383e5
+  - "Raider Mk-V" — martyn169 — https://sketchfab.com/3d-models/7e3988e1afd342418a05f1efd9128c31
+  - 라이선스: https://creativecommons.org/licenses/by/4.0/
+- 그 밖의 3D 모델: [Kenney](https://kenney.nl) — CC0
 - 글꼴: Black Han Sans, Noto Sans KR — SIL Open Font License 1.1
