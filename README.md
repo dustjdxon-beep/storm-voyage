@@ -1,11 +1,11 @@
 # 폭풍 항해
 
-폭풍 치는 저녁 바다에서 배를 몰고 2분을 버티는 게임이에요. 배 바로 뒤에서 따라가는 전투 시점이 기본이고, 위에서 넓게 보는 시점으로도 바꿀 수 있어요. 지금은 시험판(0.4.0)이에요.
+실사 군함을 골라 아군 함대와 함께 적 함대를 격침하는 해전 게임이에요. 주포·어뢰·미사일로 싸우고, 섬 뒤에 숨어 포탄을 피할 수 있어요. 적은 세 번 몰려오고 마지막엔 적 기함이 나와요. 이긴 금화로 더 큰 배를 사요. 예전의 폭풍 생존 게임도 사령부의 «폭풍 생존 모드» 버튼으로 할 수 있어요. 지금은 시험판(0.5.0)이에요.
 
 ## 받기
 
-- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (35MB)
-- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (46MB, 압축 파일)
+- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (43MB)
+- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (54MB, 압축 파일)
 
 ## 폰에 설치하기
 
@@ -20,9 +20,9 @@
 2. 받은 **StormVoyage-PC** 압축 파일을 더블클릭하고, 안에 있는 **StormVoyage**를 더블클릭해요. 압축 풀기를 물으면 **모두 압축 풀기** 후 다시 더블클릭해요.
 3. 파란 "Windows의 PC 보호" 창이 뜨면 **추가 정보** → **실행**을 눌러요.
 
-조작: W 앞으로, A·D 방향, S 감속, 마우스로 주포 조준, 스페이스 충격파, Shift 부스터, 1·2·3 강화 카드, V 시점 바꾸기, Esc 일시 정지, M 소리 켜고 끄기, F11 전체 화면.
+조작: W·S 속도 단계, A·D 방향, 마우스로 조준, 클릭이나 스페이스로 발사, 1 주포 · 2 어뢰 · 3 미사일 · 4 수리(R), 오른쪽 버튼이나 Shift로 망원경, 휠로 조준 거리, Esc 일시 정지, M 소리 켜고 끄기, F11 전체 화면.
 
-폰에서는 왼쪽 스틱을 위로 밀면 앞으로, 옆으로 밀면 방향, 아래로 당기면 감속이에요. 오른쪽 위 ‖ 버튼으로 멈추고, 거기서 소리·진동·시점을 바꿀 수 있어요. 게임 중 문제가 생기면 화면 아래에 빨간 안내가 떠요. 그 화면을 찍어 보내 주세요.
+폰에서는 왼쪽 아래를 끌어서 조종해요. 옆으로 밀면 방향, 위·아래로 밀면 속도 단계가 바뀌어요(왼쪽 속도판을 눌러도 돼요). 오른쪽 화면을 끌면 조준, 빨간 «발사» 버튼으로 쏘고, 아래 칸을 눌러 무기를 바꿔요. 오른쪽 위 ‖ 버튼으로 멈추고 소리를 끌 수 있어요. 게임 중 문제가 생기면 화면 아래에 빨간 안내가 떠요. 그 화면을 찍어 보내 주세요.
 
 ## 알아두기
 
@@ -39,6 +39,17 @@
   - "Tug" — karnivool1988 — https://sketchfab.com/3d-models/2916aec5032b4196b89ea9a2d1e9277a
   - "Viking Longship" — Foxx Assets — https://sketchfab.com/3d-models/ecc03f0875e34a0cb2e66c40b22383e5
   - "Raider Mk-V" — martyn169 — https://sketchfab.com/3d-models/7e3988e1afd342418a05f1efd9128c31
+  - 라이선스: https://creativecommons.org/licenses/by/4.0/
+- 해전 모드 군함·섬 3D 모델 (CC BY 4.0, 부품 합치기·크기·방향 조정·면 수 줄이기·그림을 꼭짓점 색으로 굽기로 고쳐 씀):
+  - "South Korean Destroyer Chung Mu" — shangus930 — https://sketchfab.com/3d-models/9cf33c04f8d244638806b8dc37de098f
+  - "French destroyer Desaix" — 全斗焕 — https://sketchfab.com/3d-models/44aa1d08f80b406eab5c64186ddc1a1b
+  - "Japanese Light Cruiser X-九头龙（Kuzuryu）" — 全斗焕 — https://sketchfab.com/3d-models/058ec996f4e74b93ae7cf906d470fb04
+  - "U.S.Navy Destoryer Willis A. Lee" — 全斗焕 — https://sketchfab.com/3d-models/69ae6c5ba6574ba1b9cf67ffd3052a79
+  - "German Destroyer Z-57" — 全斗焕 — https://sketchfab.com/3d-models/31ca57a960a5491e9d6e1f57ec079c4e
+  - "USS Zumwalt (DDG-1000)" — yakudami — https://sketchfab.com/3d-models/f521d9c702284768adeeddef199389a0
+  - "U- Boat" — Ashkelon — https://sketchfab.com/3d-models/eae3d9b194f542f29cd80b6a1e9504a6
+  - "Yamato" — tanklover — https://sketchfab.com/3d-models/d6c3ff1f15344a31b1120f48fd2718c5
+  - "Green Island" — bilgehan.korkmaz — https://sketchfab.com/3d-models/79445f7196e24f4e833247f82aeaea0b
   - 라이선스: https://creativecommons.org/licenses/by/4.0/
 - 그 밖의 3D 모델: [Kenney](https://kenney.nl) — CC0
 - 글꼴: Black Han Sans, Noto Sans KR — SIL Open Font License 1.1
