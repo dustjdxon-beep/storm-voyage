@@ -4,8 +4,8 @@
 
 ## 받기
 
-- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (43MB)
-- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (54MB, 압축 파일)
+- **안드로이드 폰:** [StormVoyage.apk 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage.apk) (51MB)
+- **윈도우 PC:** [StormVoyage-PC.zip 받기](https://github.com/dustjdxon-beep/storm-voyage/raw/main/StormVoyage-PC.zip) (61MB, 압축 파일)
 
 ## 폰에 설치하기
 
@@ -68,6 +68,12 @@
   - "USS Zumwalt (DDG-1000)" — yakudami — https://sketchfab.com/3d-models/f521d9c702284768adeeddef199389a0
   - "U- Boat" — Ashkelon — https://sketchfab.com/3d-models/eae3d9b194f542f29cd80b6a1e9504a6
   - "Yamato" — tanklover — https://sketchfab.com/3d-models/d6c3ff1f15344a31b1120f48fd2718c5
+  - "1:1 Low poly US NAVY DDG-51 USS Arleigh Burke." — WTigerTw — https://sketchfab.com/3d-models/17be09c31c6047e4a5969b68c29eba03
+  - "Aircraft Carrier" — Sengchor — https://sketchfab.com/3d-models/b3bccf4ff20d44a78fa844e4989cb875
+  - "USS NC Battleship" — h1ggs — https://sketchfab.com/3d-models/1565aa9d76784fffb0659e4a246a15aa
+  - "Bismark battleship" — everlastinggrey — https://sketchfab.com/3d-models/dfc8b1756ce3419287a9e43a9b9dd21c
+  - "IJN Mogami" — oiopu — https://sketchfab.com/3d-models/d5627788c9474d66b64d31abac3d7744
+  - "IJN Kongo" — oiopu — https://sketchfab.com/3d-models/5ed3cddeefdc4d9a91bfc036fb3b923c
   - "Green Island" — bilgehan.korkmaz — https://sketchfab.com/3d-models/79445f7196e24f4e833247f82aeaea0b
   - 라이선스: https://creativecommons.org/licenses/by/4.0/
 - 그 밖의 3D 모델: [Kenney](https://kenney.nl) — CC0
